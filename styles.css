@@ -1,0 +1,13 @@
+@import "tailwindcss";
+
+h1 {
+    font-family: "Cinzel Decorative";
+}
+
+h2, h3 {
+    font-family: "Inter";
+}
+
+#hero {
+    font-family: "Cinzel Decorative";
+}
