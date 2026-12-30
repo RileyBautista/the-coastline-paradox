@@ -1,16 +1,45 @@
 const partitionSlider = document.getElementById("curve-slider");
 const curveSliderOutput = document.getElementById("curve-slider-output");
 const adjustableCurveImage = document.getElementById("adjustable-curve");
+const coastlineSlider = document.getElementById("coastline-slider");
+const coastlineOutput = document.getElementById("coastline-output");
+const coastlineImage = document.getElementById("coastline-image");
 
 let numPartitions, approxTotalLength, partitionLength;
+let coastlineLength, coastlinePartitionLength;
 
 curveDemo();
+coastlineDemo();
 
 partitionSlider.oninput = function(){
     curveDemo();
     console.log(partitionSlider.value);
 }
 
+coastlineSlider.oninput = function(){
+    coastlineDemo();
+}
+
+function coastlineDemo(){
+    switch (Number(coastlineSlider.value)){
+        case 1:
+            coastlineLength = 2350;
+            coastlinePartitionLength = 200;
+            break;
+        case 2: 
+            coastlineLength = 2775;
+            coastlinePartitionLength = 100;
+            break;
+        case 3: 
+            coastlineLength = 3425;
+            coastlinePartitionLength = 50;
+            break;
+    }
+
+    coastlineOutput.innerHTML = `Coastline Length: ` + coastlineLength + `km <br>
+                                 Partition Length: ` + coastlinePartitionLength + `km`;
+    coastlineImage.src = `assets/uk/` + coastlineSlider.value + `.png`;
+}
 
 function curveDemo(){
     switch (Number(partitionSlider.value)){

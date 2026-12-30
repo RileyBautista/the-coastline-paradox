@@ -55,22 +55,52 @@
         <div class="bg-stone-50 grid grid-cols-2 py-20">
             <div class="flex items-center justify-center">
                 <div class="mx-20 w-90 ">
-                    <h2 id="hero" class="text-stone-900 text-3xl font-inter font-medium">Applying This to Coastlines</h2>
+                    <h2 id="hero" class="text-stone-900 text-3xl font-inter font-medium">Wait... Won't I eventually get the true length of the curve?</h2>
                     <br>
-                    <p class="text-stone-800 text-sm font-inter">Drag the slider to change the partition length and watch how the measured length shifts even though the underlying curve stays the same</p>
+                    <p class="text-stone-800 text-sm font-inter">You might wonder if this disproves the Coastline Paradox. With a well-behaved curve, smaller partitions eventually approach a true length, but geography doesn't play by the same rules.</p>
                     <br>
-                    <input class="accent-stone-950" id="curve-slider" type="range" min="0" max="8" step="2">
-                    <br> <br>
                 </div>
             </div>
             <div class="flex flex-col items-center justify-center">
-                <img id="adjustable-curve" class="w-75 " src="assets/arclength2.png">
-                <p class="font-inter text-sm" id="curve-slider-output">
-                    Number of Partitions: <br>
-                    Partition Length: <br>
-                    Approximate Size:  
-                </p>
+                <img class="w-125 p-2" src="assets/arc_length.gif">
             </div>
+        </div>
+        <div class="bg-stone-50">
+            <hr class="bg-stone-400 border-stone-400">
+        </div>
+        <div class="bg-stone-50 grid grid-cols-2 py-20">
+            <div class="flex flex-col items-center justify-center">
+                <img class="w-125 p-2" src="assets/fractal.gif">
+            </div>
+            <div class="flex items-center justify-center">
+                <div class="mx-20 w-90 ">
+                    <h2 id="hero" class="text-stone-900 text-3xl font-inter font-medium">What Makes Coastlines Different?</h2>
+                    <br>
+                    <p class="text-stone-800 text-sm font-inter">Coastlines are more like <u>fractals</u>, when you zoom in, instead of flattening down to a defined edge, coastlines reveal more and more crevices, bays, edges (length) that can be measured.</p>
+                    <br>
+                </div>
+            </div>
+        </div>
+        <div class="bg-stone-50">
+            <hr class="bg-stone-400 border-stone-400">
+        </div>
+        <div class="bg-stone-50 grid grid-cols-2 py-20">
+            <div class="flex items-center justify-center">
+                <div class="mx-20 w-90 ">
+                    <h2 id="hero" class="text-stone-900 text-3xl font-inter font-medium">Zoom in on <br> <b>The United Kingdom</b></h2>
+                    <br>
+                    <p class="text-stone-800 text-sm font-inter">Use the slider below to see how the measured coastline of the United Kingdom increases when you increase the resolution </p>
+                        <input class="accent-stone-950" id="coastline-slider" type="range" min="1" max="3" step="1">
+                    <br>
+                </div>
+            </div>
+            <div class="flex flex-col items-center justify-center">
+                <img id="coastline-image" class="h-100 object-cover p-2" src="assets/uk/3.png">
+                <p id="coastline-output" class="font-inter text-sm">
+                    Coastline Length: <br>
+                    Partition Length: <br>
+                </p>
+            </div>        
         </div>
 
     </main>
