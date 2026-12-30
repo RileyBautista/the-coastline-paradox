@@ -1,13 +1,12 @@
 @import "tailwindcss";
 
-h1 {
-    font-family: "Cinzel Decorative";
+@theme {
+  --font-cinzel: "Cinzel Decorative", serif; 
+  --font-inter: "Inter";
 }
 
-h2, h3 {
-    font-family: "Inter";
-}
-
-#hero {
-    font-family: "Cinzel Decorative";
+hr {
+  width: 20%;
+  margin-left: 40%;
+  margin-right: 40%;
 }
